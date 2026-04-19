@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  nexus-soc:
+    build: .
+    ports:
+      - "8080:3000"
+    environment:
+      - PORT=3000
+      - FLAG=CTF{n3xus_m4st3r_h4ck3r_g1t_jwt_sst1_rce_2026}
+    restart: always
